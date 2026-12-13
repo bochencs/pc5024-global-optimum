@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 206602, "objective": 206602, "improves_record": true, "message": "Certified uniform gap lower bound: 206602 ppm of incident power"}
